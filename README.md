@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey there, I'm Mexico156
 
-<!--
-**Mexico156/Mexico156** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer. Ship small, ship often.
 
-Here are some ideas to get you started:
+**Daily drivers:** Ruby, TypeScript & React, OCaml, Go, Julia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Away from the keyboard:** Loves cycling. Trying to keep the plants alive.
+
+**Spoken languages:** Conversational Slovak
+
+**Who am I:** Embedded systems developer · TypeScript, React & Node.js.
+
+**These days:** Exploring Python; Building a side project that keeps growing; Learning Java and Swift.
+
+Cheers!
